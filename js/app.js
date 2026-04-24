@@ -30,7 +30,7 @@ function guardarDatos() {
 
 // CARGAR PRODUCTOS (ASYNC)
 async function cargarProductos() {
-  const response = await fetch("../data/productos.json")
+  const response = await fetch("./data/productos.json")
   productos = await response.json()
   renderProductos()
 }
